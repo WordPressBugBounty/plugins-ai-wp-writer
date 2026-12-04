@@ -228,7 +228,7 @@
 
 	.aiassist-image-block .aiassist-image-promt{
 		width: 60%;
-		height: 39px;
+		height: 35px;
 		outline: none;
 		left: -2px;
 		font-size: 15px;
@@ -269,7 +269,7 @@
 	.aiassist-image-block .aiassist-image-save,
 	.aiassist-image-block .aiassist-image-generate,
 	.aiassist-image-block .aiassist-image-translate{
-		height: 39px;
+		height: 40px;
 		background: none;
 		border: solid 1px #ccc;
 	}

@@ -1575,6 +1575,10 @@ class AIASIST{
 	}
 	
 	public function block_scripts(){
+		
+		if( ! is_admin() )
+			return;
+		
 		wp_enqueue_style('aiassist-block', plugin_dir_url( __FILE__ ) .'assets/css/block-style.css', [], time());
 		wp_enqueue_script('aiassist-block', plugin_dir_url( __FILE__ ) .'assets/js/block-app.js?t='. time(), [ 'jquery', 'wp-data' ], false, false );
 		
